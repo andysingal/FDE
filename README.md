@@ -14,3 +14,5 @@
 ### Useful Repo
 
 [FDE-course](https://github.com/priyankavergadia/fde-cookbook)
+
+[FDE-couse-II](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap)

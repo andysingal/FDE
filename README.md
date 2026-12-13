@@ -232,6 +232,17 @@ A human escalation path and clear boundaries for automated answers will be impor
 
 *Note: This document contains a mixture of interview observations, initial hypotheses and proposed discovery activities. Hypotheses and proposed activities should not be represented as confirmed customer findings.*
 ```
+Write docs/problem-statement.md (one page: who has the problem, what it costs today, what success looks like) and docs/requirements.md (user stories with acceptance criteria, non-functional requirements, open questions). Use only what the notes say. Anything the notes do not answer goes under open questions
+
+For every requirement and every number in both files, add in brackets the line of docs/discovery-notes.md it comes from. If a statement has no line in the notes, move it to open questions 
+
+Use in claude to answer it 
+
+make sure to save everything 
+
+git diff --stat 
+
+
 
 
 ### Useful Repo

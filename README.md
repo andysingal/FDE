@@ -242,6 +242,7 @@ make sure to save everything
 
 git diff --stat 
 
+<img width="979" height="497" alt="Screenshot 2026-12-13 at 5 10 46 PM" src="https://github.com/user-attachments/assets/74e48679-f6cb-4ecb-9dea-e920cad41619" />
 
 
 
@@ -250,3 +251,6 @@ git diff --stat
 [FDE-course](https://github.com/priyankavergadia/fde-cookbook)
 
 [FDE-couse-II](https://github.com/amitshekhariitbhu/forward-deployed-engineer-roadmap)
+
+
+

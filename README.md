@@ -8,3 +8,9 @@
 ### Agent build and review 
 
 <img width="886" height="440" alt="Screenshot 2026-12-13 at 1 12 10 PM" src="https://github.com/user-attachments/assets/67028210-35a3-4669-aafe-0f700f55e39d" />
+
+
+
+### Useful Repo
+
+[FDE-course](https://github.com/priyankavergadia/fde-cookbook)
